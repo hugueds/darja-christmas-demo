@@ -13,3 +13,7 @@ This standalone browser demo is a snapshot from 24 December 2026. It runs indepe
 ## Credits
 
 Game design, mock sprites, stage artwork, music and original synthesized effects from Darja vs Monsters. The browser adaptation uses JavaScript and Canvas. Five effects use [Kenney Sci-Fi Sounds](https://kenney.nl/assets/sci-fi-sounds) and [Kenney Impact Sounds](https://kenney.nl/assets/impact-sounds), released under [CC0](https://creativecommons.org/publicdomain/zero/1.0/). The adapted sounds use laserSmall_001, explosionCrunch_000, impactMining_000, impactPlate_light_002 and impactPlate_medium_000. See the [source credits](https://github.com/manuel-palacio/brickstorm/blob/main/CREDITS.md).
+
+## Gamepad setup
+
+With the game tab active, press a controller button. **Gamepad ✓** means the browser detected the controller. Use the keyboard and controller together or switch at any time. If the layout differs, choose **Gamepad → Map buttons**, then press and release each requested button. The game remembers the four assignments for that controller when browser storage permits. Disconnecting the active controller pauses the game. Use Escape to continue on the keyboard.
